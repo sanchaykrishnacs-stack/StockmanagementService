@@ -1,0 +1,25 @@
+line,movement_id,status,detail
+2,MOVEMENT-0001,APPLIED,balance=11
+3,MOVEMENT-0002,REJECTED,"Insufficient stock: available 0, requested 9"
+4,MOVEMENT-0003,APPLIED,balance=12
+5,MOVEMENT-0004,APPLIED,balance=3
+6,MOVEMENT-0005,REJECTED,"Insufficient stock: available 0, requested 3"
+7,MOVEMENT-0006,APPLIED,balance=2
+8,MOVEMENT-0007,APPLIED,balance=4
+9,MOVEMENT-0008,REJECTED,"Insufficient stock: available 0, requested 7"
+10,MOVEMENT-0009,APPLIED,balance=10
+11,MOVEMENT-0010,REJECTED,"Insufficient stock: available 0, requested 6"
+12,MOVEMENT-0011,APPLIED,balance=7
+13,MOVEMENT-0012,APPLIED,balance=14
+14,MOVEMENT-0013,REJECTED,"Insufficient stock: available 0, requested 10"
+15,MOVEMENT-0014,APPLIED,balance=6
+16,MOVEMENT-0015,APPLIED,balance=5
+17,MOVEMENT-0016,APPLIED,balance=1
+18,MOVEMENT-0017,APPLIED,balance=4
+19,MOVEMENT-0018,REJECTED,"Insufficient stock: available 0, requested 8"
+20,MOVEMENT-0019,APPLIED,balance=8
+21,MOVEMENT-0020,REJECTED,"Insufficient stock: available 0, requested 5"
+22,MOVEMENT-0021,APPLIED,balance=10
+23,MOVEMENT-0022,APPLIED,balance=12
+24,MOVEMENT-0023,APPLIED,balance=4
+25,MOVEMENT-0024,APPLIED,balance=4
